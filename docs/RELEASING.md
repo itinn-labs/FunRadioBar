@@ -1,6 +1,8 @@
 # Releasing FunRadioBar
 
-Listeners install from GitHub Releases. The app reads the signed feed at `https://github.com/robo-sk/FunRadioBar/releases/latest/download/appcast.xml`. Each feed points to its own tag’s ZIP. GitHub makes the new feed available to listeners when you publish a stable release and mark it latest.
+Listeners install from GitHub Releases. The app reads the signed feed at `https://github.com/itinn-labs/FunRadioBar/releases/latest/download/appcast.xml`. Each feed points to its own tag’s ZIP. GitHub makes the new feed available to listeners when you publish a stable release and mark it latest.
+
+Keep the previous repository path under the original owner unused. Existing installations through 1.0.4 use GitHub’s transfer redirect for both the feed and the download. Keep the original Sparkle key.
 
 ## One-time signing setup
 
@@ -18,7 +20,7 @@ The release publisher is **itinn s.r.o.** (Apple team `LQJNDVBL43`). The **relea
 For example, from the directory containing your certificate export, this command stores it directly in Actions:
 
 ```sh
-base64 < DeveloperID.p12 | gh secret set DEVELOPER_ID_P12_BASE64 -R robo-sk/FunRadioBar --env release
+base64 < DeveloperID.p12 | gh secret set DEVELOPER_ID_P12_BASE64 -R itinn-labs/FunRadioBar --env release
 ```
 
 Apple signs the identity certificate and checks the submitted app for distribution. Sparkle verifies the signatures on the feed and ZIP whenever it updates an installation. Replacing the Sparkle key without a migration plan will strand existing installations. [Apple Developer ID](https://developer.apple.com/developer-id/) · [Sparkle signing and key rotation](https://sparkle-project.org/documentation/#3-seal-your-updates-for-security)
@@ -27,7 +29,7 @@ When renewing the Developer ID certificate, verify its team and update the pinne
 
 ## Cut a release
 
-1. Open the **public checkout** of `robo-sk/FunRadioBar`. Confirm the commit is on `main`. Choose a stable, higher version such as `1.0.0` and then `1.0.1`. Both the visible version and Sparkle’s build number come from this tag.
+1. Open the **public checkout** of `itinn-labs/FunRadioBar`. Confirm the commit is on `main`. Choose a stable, higher version such as `1.0.0` and then `1.0.1`. Both the visible version and Sparkle’s build number come from this tag.
 2. Tag the chosen commit and push only that tag. For example, for the first release:
 
    ```sh

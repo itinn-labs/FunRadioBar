@@ -137,7 +137,7 @@ cat > "$CONTENTS_DIR/Info.plist" <<EOF
     <key>NSHighResolutionCapable</key>
     <true/>
     <key>SUFeedURL</key>
-    <string>https://github.com/robo-sk/FunRadioBar/releases/latest/download/appcast.xml</string>
+    <string>https://github.com/itinn-labs/FunRadioBar/releases/latest/download/appcast.xml</string>
     <key>SUPublicEDKey</key>
     <string>MVRppXb2u+x9fvOyG0r7z2wrNi/xqu53g5oWZRt5YC4=</string>
     <key>SURequireSignedFeed</key>

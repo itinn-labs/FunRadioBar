@@ -3,7 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 app=dist/FunRadioBar.app
 version=$(/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' "$app/Contents/Info.plist")
-prefix="https://github.com/robo-sk/FunRadioBar/releases/download/v$version"
+prefix="https://github.com/itinn-labs/FunRadioBar/releases/download/v$version"
 out=${1:?Pass a new output directory}
 mkdir "$out"
 archive="$out/FunRadioBar.zip"
